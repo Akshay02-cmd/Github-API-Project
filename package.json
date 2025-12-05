@@ -1,0 +1,32 @@
+{
+  "name": "github-api-project",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js",
+    "server": "node src/server.js",
+    "cli": "node src/cli.js"
+  },
+  "keywords": [
+    "node.js",
+    "express",
+    "github",
+    "api",
+    "rest",
+    "integration"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "GitHub API Integration - Fetch and filter repository data with caching",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "http-status-codes": "^2.3.0"
+  }
+}
